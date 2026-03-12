@@ -1,38 +1,80 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.orange{
   display: flex;
-  flex-direction: column;
+  /* justify-content: flex-end; */
+  
+}
+.hader{
+  display: flex;
+  /* background-color: aqua; */
+  border-bottom: 2px solid green;
+  margin-top: 20px;
+  justify-content: space-around;
   align-items: center;
+  
+}
+.table{
+  display: flex;
+  /* background-color: aqua; */
+  justify-content: space-between;
+  width: 1200px;
+}
+.column{
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: space-between;
+  width: 1200px;
+  
+}
+.submit{
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+}
+.fouter{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+}
+.blue{
+  /* background-color: aqua; */
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ border-bottom: 2px solid black;
+ /* width: 1200px; */
+}
+.black{
+  /* background-color: blue; */
+  /* justify-content: space-around; */
+  /* display: flex; */
+  width: 1200px;
+}
+.index{
+  /* background-color: brown; */
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid black;
+  /* align-items: center; */
+}
+.black{
+  /* background-color: red; */
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+  border-bottom: 2px solid black;
+  width: 1300px;
+}
+.pink{
+  /* background-color: chartreuse; */
+  display: flex;
+  justify-items: center;
+  justify-content: space-around;
+  border-bottom: 2px solid black;
+}
+.gray{
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
